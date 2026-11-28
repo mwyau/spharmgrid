@@ -78,7 +78,7 @@ dev = [
     { include-group = "docs" },
     { include-group = "test" },
     "ruff==0.17.6",
-    "ty==0.0.107",
+    "ty==0.0.110",
 ]
 docs = [
     "myst-parser>=5.1.0",
